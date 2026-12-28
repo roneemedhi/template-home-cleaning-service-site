@@ -1,23 +1,44 @@
 # Template Home Cleaning Service Site
 
-> Reusable React and Tailwind website template for residential home-cleaning businesses.
+Reusable React and Tailwind website template for residential home-cleaning businesses.
 
-🚀 **Live Interactive Demo:** [Launch App](https://productbyronee.me)  
 🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
-
----
 
 ## Overview
 
-**Template Home Cleaning Service Site** is an interactive web application designed to support the workflow described above.
+Reusable React and Tailwind website template for residential home-cleaning businesses.
+
+## Who it is for
+
+Home-cleaning businesses that need a service website starting point they can customise.
 
 ## Key Capabilities
 
-- **Focused Workflow:** Showcase residential home-cleaning services.
-- **Useful Decisions:** Present service details and customer contact paths.
-- **Practical Outcomes:** Start from a reusable React and Tailwind layout.
+- Showcase residential home-cleaning services
+- Present service details and customer contact paths
+- Start from a reusable React and Tailwind layout
+
+## Status and notes
+
+This is a reusable template to clone and customise. There is no separate live demo of this template, so no demo link is claimed here.
 
 ## Tech Stack
 
-- **Frontend:** React, TypeScript, Tailwind CSS, Vite
-- **Architecture:** Rapid AI-native 0→1 prototype built by **Ronee Medhi**
+React, TypeScript, Tailwind CSS and Vite.
+
+## Quickstart
+
+```bash
+git clone https://github.com/roneemedhi/template-home-cleaning-service-site.git
+cd template-home-cleaning-service-site
+npm install
+npm run dev
+```
+
+## Contributing
+
+Issues and pull requests are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) first and keep changes focused. Never commit secrets or personal information.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE).
