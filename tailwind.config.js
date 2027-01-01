@@ -1,19 +1,20 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: ['class', '[data-theme="dark"]'],
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
       // Brand palette — change these five values to re-theme the whole site.
       colors: {
         cream: '#F6F1E7', // main page background
-        sage: '#8FA68E', // headers, buttons, accents
-        'sage-dark': '#7A9079', // button hover / darker accent
+        sage: '#47634D', // headers, buttons, accents
+        'sage-dark': '#38503E', // button hover / darker accent
         forest: '#2F4A3A', // body text and footer
       },
-      // Fonts loaded from Google Fonts in index.html.
+      // System font stacks, no external font host (CSP).
       fontFamily: {
-        serif: ['"DM Serif Display"', 'Georgia', 'serif'], // headings
-        sans: ['"DM Sans"', 'system-ui', 'sans-serif'], // body
+        serif: ['"Georgia"', 'Georgia', 'serif'], // headings
+        sans: ['"system-ui"', 'system-ui', 'sans-serif'], // body
       },
       borderRadius: {
         xl: '1rem',

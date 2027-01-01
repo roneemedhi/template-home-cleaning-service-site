@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Menu, X, Leaf } from 'lucide-react';
 import { company } from '@/data/content';
+import { ThemeToggle } from './ThemeToggle';
 
 // Anchor links shown in the header and footer. Each `href` points at a section id.
 const navLinks = [
@@ -43,6 +44,8 @@ export default function Header() {
             </a>
           </li>
         </ul>
+
+        <ThemeToggle />
 
         {/* Mobile hamburger toggle */}
         <button
