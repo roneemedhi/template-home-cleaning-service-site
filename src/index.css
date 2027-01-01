@@ -114,3 +114,11 @@ section .eyebrow.text-terracotta-light, .text-terracotta-light { color: #f0b48f 
 .text-electric-100 { color: #ffffff !important; }
 [data-theme="dark"] .bg-cream-50\/95 { background-color: rgba(16,21,18,0.96) !important; }
 [data-theme="dark"] .text-ink-900\/10 { color: #93a398 !important; }
+
+/* Leaflet attribution: 44px touch targets and AA link contrast on the
+   attribution background, in both themes (found in live QA with the real
+   Leaflet bundle, which the sandboxed QA had stubbed). */
+.leaflet-control-attribution { padding: 0 6px; }
+.leaflet-control-attribution a {
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px;
+  color: #004d6e !important; }
