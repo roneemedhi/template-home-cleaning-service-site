@@ -1543,3 +1543,4 @@ section .eyebrow.text-terracotta-light, .text-terracotta-light {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
 }
+.leaflet-control-attribution{padding:0 6px}.leaflet-control-attribution a{display:inline-flex;align-items:center;min-height:44px;padding:0 4px;color:#004d6e!important}
