@@ -2,7 +2,7 @@ import { hero } from '@/data/content';
 
 export default function Hero() {
   return (
-    <section id="top" className="relative">
+    <section id="top" className="relative bg-cream">
       <div className="relative h-[70vh] min-h-[460px] w-full overflow-hidden">
         <img
           src={hero.image}
